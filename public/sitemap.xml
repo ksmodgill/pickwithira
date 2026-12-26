@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pickwithira.com/</loc></url>
-  <url><loc>https://pickwithira.com/about/</loc></url>
-  <url><loc>https://pickwithira.com/disclosure/</loc></url>
-  <url><loc>https://pickwithira.com/privacy/</loc></url>
-  <url><loc>https://pickwithira.com/blog/steel-vs-plastic-kitchen-containers/</loc></url>
-  <url><loc>https://pickwithira.com/blog/kitchen-sink-caddy-rust-proof-guide/</loc></url>
-  <url><loc>https://pickwithira.com/blog/glass-oil-dispenser-vs-plastic-bottle/</loc></url>
-  <url><loc>https://pickwithira.com/blog/masala-dabba-glass-lid-vs-steel-lid/</loc></url>
-  <url><loc>https://pickwithira.com/blog/under-sink-sliding-organizer-under-999/</loc></url>
-  <url><loc>https://pickwithira.com/blog/silicone-vs-wooden-spatula-non-stick/</loc></url>
-  <url><loc>https://pickwithira.com/blog/fridge-draining-storage-boxes-review/</loc></url>
+  <url><loc>https://www.pickwithira.com/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.pickwithira.com/picks/</loc><lastmod>2026-12-26</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.pickwithira.com/about/</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.pickwithira.com/disclosure/</loc><lastmod>2026-12-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://www.pickwithira.com/privacy/</loc><lastmod>2026-12-26</lastmod><priority>0.4</priority></url>
+  <url><loc>https://www.pickwithira.com/blog/steel-vs-plastic-kitchen-containers/</loc><lastmod>2026-12-27</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.pickwithira.com/blog/kitchen-sink-caddy-rust-proof-guide/</loc><lastmod>2026-12-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.pickwithira.com/blog/glass-oil-dispenser-vs-plastic-bottle/</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.pickwithira.com/blog/masala-dabba-glass-lid-vs-steel-lid/</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.pickwithira.com/blog/under-sink-sliding-organizer-under-999/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.pickwithira.com/blog/silicone-vs-wooden-spatula-non-stick/</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.pickwithira.com/blog/fridge-draining-storage-boxes-review/</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority></url>
 </urlset>
