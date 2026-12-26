@@ -11,6 +11,11 @@
       "url": "https://www.flipkart.com/search?q=stainless+steel+kitchen+storage+containers+set"
     },
     {
+      "store": "Myntra",
+      "label": "Myntra Home Steel Storage Jars",
+      "url": "https://www.myntra.com/kitchen-storage-containers?rawQuery=stainless+steel+kitchen+containers"
+    },
+    {
       "store": "Meesho",
       "label": "Budget Steel Dabba Combo",
       "url": "https://www.meesho.com/search?q=stainless+steel+kitchen+container+set"
@@ -26,6 +31,11 @@
       "store": "Flipkart",
       "label": "Rust-Proof Sink Organizer",
       "url": "https://www.flipkart.com/search?q=stainless+steel+kitchen+sink+organizer+drain+tray"
+    },
+    {
+      "store": "Myntra",
+      "label": "Myntra Home Kitchen Organizers",
+      "url": "https://www.myntra.com/kitchen-organizers?rawQuery=kitchen+sink+organizer"
     },
     {
       "store": "Meesho",
@@ -45,6 +55,11 @@
       "url": "https://www.flipkart.com/search?q=glass+oil+dispenser+auto+flip+cap"
     },
     {
+      "store": "Myntra",
+      "label": "Myntra Home Glass Oil Dispensers",
+      "url": "https://www.myntra.com/oil-dispenser?rawQuery=glass+oil+dispenser"
+    },
+    {
       "store": "Meesho",
       "label": "Glass Oil Dispenser Combo under ₹399",
       "url": "https://www.meesho.com/search?q=glass+oil+dispenser+bottle"
@@ -60,6 +75,11 @@
       "store": "Flipkart",
       "label": "Stainless Steel 7-Cup Spice Box",
       "url": "https://www.flipkart.com/search?q=heavy+stainless+steel+masala+box+7+cups"
+    },
+    {
+      "store": "Myntra",
+      "label": "Myntra Home Steel Spice Box",
+      "url": "https://www.myntra.com/spice-box?rawQuery=stainless+steel+masala+box"
     },
     {
       "store": "Meesho",
@@ -79,6 +99,11 @@
       "url": "https://www.flipkart.com/search?q=under+sink+2+tier+sliding+organizer+rack"
     },
     {
+      "store": "Myntra",
+      "label": "Myntra Home Kitchen Storage Racks",
+      "url": "https://www.myntra.com/kitchen-rack?rawQuery=kitchen+storage+rack+organizer"
+    },
+    {
       "store": "Meesho",
       "label": "2-Tier Kitchen Rack under ₹699",
       "url": "https://www.meesho.com/search?q=2+tier+under+sink+organizer"
@@ -96,6 +121,11 @@
       "url": "https://www.flipkart.com/search?q=food+grade+silicone+spatula+set+non+stick"
     },
     {
+      "store": "Myntra",
+      "label": "Myntra Home Silicone Spatula Sets",
+      "url": "https://www.myntra.com/spatula?rawQuery=silicone+spatula+set"
+    },
+    {
       "store": "Meesho",
       "label": "Silicone Spatula Set under ₹399",
       "url": "https://www.meesho.com/search?q=silicone+spatula+set"
@@ -111,6 +141,11 @@
       "store": "Flipkart",
       "label": "Vegetable Crisper Box with Drain Basket",
       "url": "https://www.flipkart.com/search?q=fridge+storage+box+with+drain+tray"
+    },
+    {
+      "store": "Myntra",
+      "label": "Myntra Home Fridge Storage Boxes",
+      "url": "https://www.myntra.com/fridge-storage-box?rawQuery=fridge+storage+containers"
     },
     {
       "store": "Meesho",

@@ -429,7 +429,7 @@ def build():
         <p>Har guide roz ke Indian middle-class kitchen aur room ki asli zaroorat ke liye hai — mehenge gimmicks nahi.</p>
       </div>
       <div class="trust-box">
-        <h3>2. Amazon · Flipkart · Meesho</h3>
+        <h3>2. Amazon · Flipkart · Myntra · Meesho</h3>
         <p>Sirf ek app se mat kharido — teeno stores ke options compare karke sasta aur durable item chuno.</p>
       </div>
       <div class="trust-box">
@@ -614,7 +614,7 @@ def build():
             {esc(p['verdict'])}
           </div>
 
-          <h2 id="compare-prices">Price Compare Karein (Amazon · Flipkart · Meesho)</h2>
+          <h2 id="compare-prices">Price Compare Karein (Amazon · Flipkart · Myntra · Meesho)</h2>
           <div class="stores">{store_cards}</div>
 
           <h2 id="faq">Aksar Poochhe Jaane Wale Sawaal (FAQ)</h2>
@@ -639,7 +639,7 @@ def build():
 
         sticky = f"""
         <div class="sticky-cta">
-          <div style="font-size:13px;font-weight:700;line-height:1.25">{esc(p['price_range'])}<br><span style="font-weight:500;color:var(--muted)">3 Stores Compare</span></div>
+          <div style="font-size:13px;font-weight:700;line-height:1.25">{esc(p['price_range'])}<br><span style="font-weight:500;color:var(--muted)">4 Stores Compare</span></div>
           <a class="btn teal" href="#compare-prices">Price Check Karein ↓</a>
         </div>"""
 
