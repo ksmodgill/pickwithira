@@ -1,37 +1,121 @@
 {
   "steel-vs-plastic-kitchen-containers": [
-    {"store": "Amazon India", "label": "304 Stainless Steel Dabba Set (Under ₹999)", "url": "https://www.amazon.in/s?k=stainless+steel+airtight+kitchen+storage+containers+set+under+999"},
-    {"store": "Flipkart", "label": "Steel Kitchen Storage Containers", "url": "https://www.flipkart.com/search?q=stainless+steel+kitchen+storage+containers+set"},
-    {"store": "Meesho", "label": "Budget Steel Dabba Combo", "url": "https://www.meesho.com/search?q=stainless+steel+kitchen+container+set"}
+    {
+      "store": "Amazon India",
+      "label": "304 Stainless Steel Dabba Set (Under ₹999)",
+      "url": "https://www.amazon.in/s?k=stainless+steel+airtight+kitchen+storage+containers+set+under+999&tag=pickwithira-21"
+    },
+    {
+      "store": "Flipkart",
+      "label": "Steel Kitchen Storage Containers",
+      "url": "https://www.flipkart.com/search?q=stainless+steel+kitchen+storage+containers+set"
+    },
+    {
+      "store": "Meesho",
+      "label": "Budget Steel Dabba Combo",
+      "url": "https://www.meesho.com/search?q=stainless+steel+kitchen+container+set"
+    }
   ],
   "kitchen-sink-caddy-rust-proof-guide": [
-    {"store": "Amazon India", "label": "304 Steel Sink Caddy with Drain Tray", "url": "https://www.amazon.in/s?k=304+stainless+steel+kitchen+sink+caddy+drain+tray"},
-    {"store": "Flipkart", "label": "Rust-Proof Sink Organizer", "url": "https://www.flipkart.com/search?q=stainless+steel+kitchen+sink+organizer+drain+tray"},
-    {"store": "Meesho", "label": "Silicone / Steel Sink Sponge Holder", "url": "https://www.meesho.com/search?q=kitchen+sink+sponge+holder+drain+tray"}
+    {
+      "store": "Amazon India",
+      "label": "304 Steel Sink Caddy with Drain Tray",
+      "url": "https://www.amazon.in/s?k=304+stainless+steel+kitchen+sink+caddy+drain+tray&tag=pickwithira-21"
+    },
+    {
+      "store": "Flipkart",
+      "label": "Rust-Proof Sink Organizer",
+      "url": "https://www.flipkart.com/search?q=stainless+steel+kitchen+sink+organizer+drain+tray"
+    },
+    {
+      "store": "Meesho",
+      "label": "Silicone / Steel Sink Sponge Holder",
+      "url": "https://www.meesho.com/search?q=kitchen+sink+sponge+holder+drain+tray"
+    }
   ],
   "glass-oil-dispenser-vs-plastic-bottle": [
-    {"store": "Amazon India", "label": "Auto-Flip Glass Oil Dispenser (500ml–1L)", "url": "https://www.amazon.in/s?k=auto+flip+borosilicate+glass+oil+dispenser+bottle"},
-    {"store": "Flipkart", "label": "Leak-Proof Glass Oil Bottle", "url": "https://www.flipkart.com/search?q=glass+oil+dispenser+auto+flip+cap"},
-    {"store": "Meesho", "label": "Glass Oil Dispenser Combo under ₹399", "url": "https://www.meesho.com/search?q=glass+oil+dispenser+bottle"}
+    {
+      "store": "Amazon India",
+      "label": "Auto-Flip Glass Oil Dispenser (500ml–1L)",
+      "url": "https://www.amazon.in/s?k=auto+flip+borosilicate+glass+oil+dispenser+bottle&tag=pickwithira-21"
+    },
+    {
+      "store": "Flipkart",
+      "label": "Leak-Proof Glass Oil Bottle",
+      "url": "https://www.flipkart.com/search?q=glass+oil+dispenser+auto+flip+cap"
+    },
+    {
+      "store": "Meesho",
+      "label": "Glass Oil Dispenser Combo under ₹399",
+      "url": "https://www.meesho.com/search?q=glass+oil+dispenser+bottle"
+    }
   ],
   "masala-dabba-glass-lid-vs-steel-lid": [
-    {"store": "Amazon India", "label": "Heavy Gauge Double-Lid Steel Masala Dabba", "url": "https://www.amazon.in/s?k=heavy+gauge+stainless+steel+masala+dabba+double+lid"},
-    {"store": "Flipkart", "label": "Stainless Steel 7-Cup Spice Box", "url": "https://www.flipkart.com/search?q=heavy+stainless+steel+masala+box+7+cups"},
-    {"store": "Meesho", "label": "Steel Masala Dabba under ₹499", "url": "https://www.meesho.com/search?q=stainless+steel+masala+dabba"}
+    {
+      "store": "Amazon India",
+      "label": "Heavy Gauge Double-Lid Steel Masala Dabba",
+      "url": "https://www.amazon.in/s?k=heavy+gauge+stainless+steel+masala+dabba+double+lid&tag=pickwithira-21"
+    },
+    {
+      "store": "Flipkart",
+      "label": "Stainless Steel 7-Cup Spice Box",
+      "url": "https://www.flipkart.com/search?q=heavy+stainless+steel+masala+box+7+cups"
+    },
+    {
+      "store": "Meesho",
+      "label": "Steel Masala Dabba under ₹499",
+      "url": "https://www.meesho.com/search?q=stainless+steel+masala+dabba"
+    }
   ],
   "under-sink-sliding-organizer-under-999": [
-    {"store": "Amazon India", "label": "2-Tier Metal Frame Under-Sink Sliding Rack", "url": "https://www.amazon.in/s?k=2+tier+under+sink+sliding+organizer+metal+frame"},
-    {"store": "Flipkart", "label": "Under Sink 2-Tier Storage Shelf", "url": "https://www.flipkart.com/search?q=under+sink+2+tier+sliding+organizer+rack"},
-    {"store": "Meesho", "label": "2-Tier Kitchen Rack under ₹699", "url": "https://www.meesho.com/search?q=2+tier+under+sink+organizer"}
+    {
+      "store": "Amazon India",
+      "label": "2-Tier Metal Frame Under-Sink Sliding Rack",
+      "url": "https://www.amazon.in/s?k=2+tier+under+sink+sliding+organizer+metal+frame&tag=pickwithira-21"
+    },
+    {
+      "store": "Flipkart",
+      "label": "Under Sink 2-Tier Storage Shelf",
+      "url": "https://www.flipkart.com/search?q=under+sink+2+tier+sliding+organizer+rack"
+    },
+    {
+      "store": "Meesho",
+      "label": "2-Tier Kitchen Rack under ₹699",
+      "url": "https://www.meesho.com/search?q=2+tier+under+sink+organizer"
+    }
   ],
   "silicone-vs-wooden-spatula-non-stick": [
-    {"store": "Amazon India", "label": "Seamless Food-Grade Silicone Spatula Set", "url": "https://www.amazon.in/s?k=seamless+one+piece+food+grade+silicone+spatula+set"},
-    {"store": "Flipkart", "label": "Non-Stick Silicone Cooking Utensil Set", "url": "https://www.flipkart.com/search?q=food+grade+silicone+spatula+set+non+stick"},
-    {"store": "Meesho", "label": "Silicone Spatula Set under ₹399", "url": "https://www.meesho.com/search?q=silicone+spatula+set"}
+    {
+      "store": "Amazon India",
+      "label": "Seamless Food-Grade Silicone Spatula Set",
+      "url": "https://www.amazon.in/s?k=seamless+one+piece+food+grade+silicone+spatula+set&tag=pickwithira-21"
+    },
+    {
+      "store": "Flipkart",
+      "label": "Non-Stick Silicone Cooking Utensil Set",
+      "url": "https://www.flipkart.com/search?q=food+grade+silicone+spatula+set+non+stick"
+    },
+    {
+      "store": "Meesho",
+      "label": "Silicone Spatula Set under ₹399",
+      "url": "https://www.meesho.com/search?q=silicone+spatula+set"
+    }
   ],
   "fridge-draining-storage-boxes-review": [
-    {"store": "Amazon India", "label": "Airtight Fridge Draining Storage Containers", "url": "https://www.amazon.in/s?k=fridge+storage+containers+with+drain+tray+set"},
-    {"store": "Flipkart", "label": "Vegetable Crisper Box with Drain Basket", "url": "https://www.flipkart.com/search?q=fridge+storage+box+with+drain+tray"},
-    {"store": "Meesho", "label": "4-Piece Fridge Organizer Set under ₹499", "url": "https://www.meesho.com/search?q=fridge+storage+box+drain+tray"}
+    {
+      "store": "Amazon India",
+      "label": "Airtight Fridge Draining Storage Containers",
+      "url": "https://www.amazon.in/s?k=fridge+storage+containers+with+drain+tray+set&tag=pickwithira-21"
+    },
+    {
+      "store": "Flipkart",
+      "label": "Vegetable Crisper Box with Drain Basket",
+      "url": "https://www.flipkart.com/search?q=fridge+storage+box+with+drain+tray"
+    },
+    {
+      "store": "Meesho",
+      "label": "4-Piece Fridge Organizer Set under ₹499",
+      "url": "https://www.meesho.com/search?q=fridge+storage+box+drain+tray"
+    }
   ]
 }
