@@ -419,8 +419,8 @@ def build():
         </div>
       </div>
       <div class="hero-photo">
-        <img src="/assets/ira.png" alt="Ira Sharma — Pick with Ira AI Character" width="225" height="225">
-        <div class="cap">Ira ({esc(site['handle'])}) · Transparent AI Curator</div>
+        <img src="/assets/ira.png" alt="Ira — Pick with Ira" width="225" height="225">
+        <div class="cap">Ira ({esc(site['handle'])}) · Smart Kitchen &amp; Home Picks</div>
       </div>
     </section>
 
@@ -435,7 +435,7 @@ def build():
       </div>
       <div class="trust-box">
         <h3>3. 100% Honest Disclosure</h3>
-        <p>Ira ek transparent AI character hai. Koi fake claim nahi — sirf practical material grade & usage facts.</p>
+        <p>Koi fake claim ya paid hype nahi — sirf practical material grade &amp; daily Indian kitchen usage facts.</p>
       </div>
     </section>
 
@@ -656,12 +656,12 @@ def build():
       <h1>About {esc(site['name'])}</h1>
       <p class="intro">Pick with Ira ek simple mission par chalta hai: Indian middle-class homes aur kitchens ke liye ₹999 ke neeche kaam ki cheezein dhundhna — aur saste dikhne wale kharab products se aapke paise bachana.</p>
       <h2>Ira Kaun Hai?</h2>
-      <p>Ira ek transparent <strong>AI character</strong> hai jo humare daily research aur material-comparison guides ko seedhi, aasan Hindi/Hinglish mein short videos aur blogs ke roop mein aap tak pahunchati hai.</p>
+      <p>Ira aapki daily Indian home &amp; kitchen shopping guide hai — jo humare daily research aur material-comparison guides ko seedhi, aasan Hindi/Hinglish mein short videos aur blogs ke roop mein aap tak pahunchati hai.</p>
       <h2>Hamare 3 Rules</h2>
       <ul class="chk">
         <li>Koi fake "maine 5 saal use kiya" claim nahi — hum material grade, design flaws aur common user complaints ke basis par guide banate hain.</li>
-        <li>Sirf ek store se nahi bandhte — Amazon, Flipkart aur Meesho jahan behtar deal mile wahan compare karein.</li>
-        <li>Har video aur blog par clear AI aur affiliate disclosure rakhte hain.</li>
+        <li>Sirf ek store se nahi bandhte — Amazon, Flipkart, Myntra aur Meesho jahan behtar deal mile wahan compare karein.</li>
+        <li>Har guide aur page par clear affiliate disclosure rakhte hain.</li>
       </ul>
       <h2>Koi Product Review Karwana Hai?</h2>
       <p>Kisi bhi ₹999 ke neeche wale home ya kitchen item ka honest comparison chahiye to hamare <a href="{esc(site['youtube'])}" target="_blank" rel="noopener">YouTube @pickwithira</a> ya <a href="{esc(site['instagram'])}" target="_blank" rel="noopener">Instagram @pickwithira</a> par comment karein — sabse zyada requested items par hum agla video aur guide banate hain.</p>
@@ -670,16 +670,16 @@ def build():
 
     disc_html = f"""
     <article class="post">
-      <h1>AI & Affiliate Disclosure</h1>
+      <h1>Affiliate &amp; Editorial Disclosure</h1>
       <p class="intro">{esc(site['disclosure'])}</p>
-      <h2>1. AI Character Transparency</h2>
-      <p>Pick with Ira par dikhne wala character "Ira" aur video visuals AI ki madad se banaye jaate hain. Hum har platform (YouTube, Instagram, Facebook aur is website) par iska clear label rakhte hain.</p>
+      <h2>1. Honest Review Standard</h2>
+      <p>Pick with Ira par hum sirf unhi home aur kitchen products ko recommend karte hain jinka material grade, durability aur daily Indian household use clear ho — har guide mein pros ke saath kamiyaan (cons) bhi saaf batayi jaati hain.</p>
       <h2>2. Affiliate Links Policy</h2>
       <p>Hamari guides mein Amazon, Flipkart, Meesho aur doosre stores ke links affiliate links ho sakte hain. Agar aap un links se kharidari karte hain to aapke liye price bilkul same rehti hai, aur humein ek chhota referral commission mil sakta hai jo is free content ko chalane mein madad karta hai.</p>
       <h2>3. Editorial Independence</h2>
       <p>Kisi bhi brand se paise lekar galat product ko "best" nahi kaha jata. Agar koi paid sponsorship hogi to video aur blog dono par saaf likha jayega.</p>
     </article>"""
-    write_page("disclosure/index.html", shell(site, f"AI & Affiliate Disclosure | {site['name']}", "Pick with Ira ki transparent AI aur affiliate policy.", f"{site['base_url']}/disclosure/", disc_html, active="disclosure"))
+    write_page("disclosure/index.html", shell(site, f"Affiliate Disclosure | {site['name']}", "Pick with Ira ki transparent affiliate aur review policy.", f"{site['base_url']}/disclosure/", disc_html, active="disclosure"))
 
     priv_html = f"""
     <article class="post">
