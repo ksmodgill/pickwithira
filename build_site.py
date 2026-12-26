@@ -77,7 +77,7 @@ def build_brand_images(site, posts):
     draw.text((92, 83), "UNDER Rs.999  |  REAL PICKS", font=load_font(20, True), fill=(194, 65, 12))
     draw.text((68, 150), "Pick with Ira", font=load_font(68, True), fill=(24, 24, 27))
     draw.text((68, 242), "Indian Home & Kitchen Buying Guides", font=load_font(34, True), fill=(15, 118, 110))
-    draw.text((68, 305), "Amazon  ·  Flipkart  ·  Meesho Compare", font=load_font(26, False), fill=(82, 82, 91))
+    draw.text((68, 305), "Amazon  ·  Flipkart  ·  Myntra  ·  Meesho Compare", font=load_font(25, False), fill=(82, 82, 91))
     draw.text((68, 355), "Seedhi sachai, bina bakwaas — har video ki poori guide.", font=load_font(24, False), fill=(82, 82, 91))
     draw.rounded_rectangle([68, 455, 420, 520], radius=16, fill=(194, 65, 12))
     draw.text((100, 472), "www.pickwithira.com", font=load_font(26, True), fill=(255, 255, 255))
