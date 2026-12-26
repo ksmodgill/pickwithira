@@ -230,6 +230,7 @@ def shell(site, title, description, canonical, content_html, ld_json=None, activ
         for block in (ld_json if isinstance(ld_json, list) else [ld_json]):
             ld_tags += f'<script type="application/ld+json">{json.dumps(block, ensure_ascii=False)}</script>\n'
     og_img = og_image or f"{site['base_url']}/assets/og-home.png"
+    p_verify = f'<meta name="p:domain_verify" content="{esc(site["pinterest_verify"])}">\n' if site.get("pinterest_verify") else ""
     cuelinks_tag = ""
     if site.get("cuelinks_pub_id"):
         pid = esc(site["cuelinks_pub_id"])
@@ -244,7 +245,7 @@ def shell(site, title, description, canonical, content_html, ld_json=None, activ
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title>
+{p_verify}<title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
