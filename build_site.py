@@ -317,7 +317,7 @@ header{
 .spot-media{position:relative;min-height:340px;background:#181411}
 .spot-media img{width:100%;height:100%;object-fit:cover}
 .spot-tag{
-  position:absolute;left:22px;top:22px;background:rgba(24,20,17,.85);color:#fde68a;
+  position:absolute;left:22px;bottom:22px;background:rgba(24,20,17,.85);color:#fde68a;
   font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
   padding:7px 14px;border-radius:999px;backdrop-filter:blur(8px);
 }
@@ -1145,9 +1145,9 @@ def build():
         ),
         (
             "/assets/ira/ira-glam.jpg",
-            "Twilight Conversations",
-            "New Ideas Over Candlelight & Coffee",
-            "Naye week ke topics, aap logon ke comments aur agla ₹999 ka kaunsa product sach mein worth-it hai — yahin se sabse best ideas aate hain.",
+            "Slow Afternoons",
+            "Quiet Café Window, Coffee & New Ideas",
+            "Naye week ke topics, aap logon ke comments aur agla ₹999 ka kaunsa product sach mein worth-it hai — dhoop aur iced coffee ke saath yahin se best ideas aate hain.",
         ),
     ]
 
