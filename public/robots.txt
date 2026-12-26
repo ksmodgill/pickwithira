@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pickwithira.vercel.app/sitemap.xml
