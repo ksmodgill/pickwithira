@@ -5,6 +5,7 @@ Run:  python site/build_site.py
 import html
 import json
 import shutil
+import sys
 import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
@@ -458,7 +459,7 @@ header{
 .lb-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .lb-item:hover .lb-img-wrap img{transform:scale(1.04)}
 .lb-mood{
-  position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);color:var(--ink);
+  position:absolute;bottom:14px;left:14px;background:rgba(24,20,17,.86);color:#fff;
   font-size:11px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;
   padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px);
 }
@@ -1382,3 +1383,7 @@ def build():
 
 if __name__ == "__main__":
     build()
+    if "--skip-gate" not in sys.argv:
+        sys.path.insert(0, str(PROJECT))
+        from quality_gate import assert_ready_for_publish
+        assert_ready_for_publish("site")
