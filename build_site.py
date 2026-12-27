@@ -177,7 +177,7 @@ header{
   border-bottom:1px solid var(--line);
   position:sticky;top:0;z-index:40;
 }
-.nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0;gap:16px;flex-wrap:wrap}
+.nav{display:flex;justify-content:space-between;align-items:center;padding-top:15px;padding-bottom:15px;gap:16px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:12px;color:var(--ink)}
 .logo:hover{color:var(--ink)}
 .logo img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--brand);box-shadow:0 4px 12px rgba(185,67,24,.2)}
